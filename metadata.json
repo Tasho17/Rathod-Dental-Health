@@ -1,0 +1,6 @@
+{
+  "name": "Rathod Dental Clinic & Implant Care",
+  "description": "Official website for Rathod Dental Clinic & Implant Care in Yerwada, Pune. Led by Dr. Vivek Rathod (BDS Mumbai). Book appointments, view dental services, location, and clinic contact information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
